@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Asritha! 👋
 
-<!--
-**sesha-6309/sesha-6309** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science and Engineering Undergraduate
 
-Here are some ideas to get you started:
+I'm a CSE student interested in programming, problem-solving, and exploring how technology can solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technologies & Skills
+
+- **Languages:** Python, Java
+- **Areas of Interest:** Machine Learning, Artificial Intelligence
+- **Currently Learning:** Data Structures and Algorithms, Advanced Java
+
+### 🚀 Projects
+
+- **AI-Based Rice Leaf Disease Diagnosis** – A team project exploring deep learning and environmental intelligence to support rice disease diagnosis.
+- **Python Daily Challenges** – Practising Python through small programming challenges and problem-solving exercises.
+
+### 🌱 Currently Working On
+
+- Strengthening programming fundamentals.
+- Improving problem-solving skills.
+- Exploring Machine Learning concepts.
+- Building practical projects.
+
+### 📫 Connect With Me
+
+- GitHub: [@sesha-6309](https://github.com/sesha-6309)
